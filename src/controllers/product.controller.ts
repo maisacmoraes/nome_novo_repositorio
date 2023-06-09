@@ -12,6 +12,13 @@ async function create(req: Request, res: Response) {
   res.status(201).json(product.data);
 }
 
+async function getAll(_req: Request, res: Response) {
+  const getAllProdutcs = await ProductService.getAll();
+
+  res.status(200).json(getAllProdutcs);
+}
+
 export default {
   create,
+  getAll,
 };

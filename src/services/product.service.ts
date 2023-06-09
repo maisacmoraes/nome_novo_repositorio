@@ -1,3 +1,4 @@
+import { Model } from 'sequelize';
 import { ServiceResponse } from '../types/ServiceResponse';
 import ProductModel, { ProductInputtableTypes } from '../database/models/product.model';
 import { Product } from '../types/Product';
@@ -27,6 +28,12 @@ async function create(product: ProductInputtableTypes): Promise<ServiceResponse<
   return responseService;
 }
 
+async function getAll(): Promise<Model<Product, ProductInputtableTypes>[]> {
+  const getAllProdutcs = ProductModel.findAll();
+
+  return getAllProdutcs;
+}
 export default {
   create,
+  getAll,
 };
