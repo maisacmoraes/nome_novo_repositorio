@@ -1,9 +1,11 @@
 import express from 'express';
-import productsRouter from './routes/ProductRouter';
+import routes from './routes';
 
 const app = express();
 
 app.use(express.json());
-app.use(productsRouter);
+app.use(routes.loginRouter);
+app.use(routes.productsRouter);
+// app.use(routes.ordersRouter);
 
 export default app;
