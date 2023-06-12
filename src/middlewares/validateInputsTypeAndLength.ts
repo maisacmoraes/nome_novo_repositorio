@@ -14,7 +14,8 @@ const schema = Joi.object({
 });
 
 const validateInputs = (req: Request, res: Response, next: NextFunction) => {
-  const { error } = schema.validate(req.body);
+  const { name, price } = req.body;
+  const { error } = schema.validate({ name, price });
 
   if (error) return res.status(422).json({ message: error.message });
 

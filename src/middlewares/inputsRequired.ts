@@ -9,6 +9,9 @@ const schema = Joi.object({
   price: Joi.string().required().messages({
     'any.required': '"price" is required',
   }),
+  orderId: Joi.number().required().messages({
+    'any.required': '"orderId" is required',
+  }),
 });
 
 const inputsRequired = (req: Request, res: Response, next: NextFunction) => {
