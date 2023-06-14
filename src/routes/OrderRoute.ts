@@ -1,8 +1,8 @@
-// import { Router } from 'express';
-// import orderController from '../controllers/order.controller';
+import { Router } from 'express';
+import orderController from '../controllers/order.controller';
 
-// const ordersRouter = Router();
+const ordersRouter = Router();
 
-// ordersRouter.get('/orders', orderController.getAll);
+ordersRouter.get('/orders', orderController.getAll);
 
-// export default ordersRouter;
+export default ordersRouter;

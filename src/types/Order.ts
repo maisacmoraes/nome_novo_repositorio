@@ -1,5 +1,13 @@
+import { Product } from './Product';
+
 export type Order = {
   id: number;
   userId: number;
-  productId?: number;
+  productIds?: Product[];
+};
+
+export type NewOrder = {
+  id: number;
+  userId: number;
+  productIds?: number[];
 };
