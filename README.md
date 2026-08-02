@@ -84,8 +84,8 @@ src/
 ## Installation
 
 ```bash
-git clone https://github.com/maisa-moraes/sd-027-a-project-trybesmith.git
-cd sd-027-a-project-trybesmith
+git clone https://github.com/maisa-moraes/nodejs-commerce-api.git
+cd nodejs-commerce-api
 ```
 
 ## Running the Application
